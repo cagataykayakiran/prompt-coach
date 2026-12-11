@@ -1,0 +1,42 @@
+{
+  "name": "prompt-coach",
+  "version": "0.1.0",
+  "description": "Claude Code için prompt denetçisi: belirsiz istekleri, dev yapıştırmaları, sızan anahtarları ve şişmiş oturumları gönderilmeden yakalar; token maliyetini gösterir. Türkçe + English.",
+  "type": "module",
+  "bin": {
+    "prompt-coach": "bin/prompt-coach.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./claude-code": "./src/adapters/claude-code.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "prompt",
+    "linter",
+    "claude-code",
+    "claude",
+    "tokens",
+    "cost",
+    "hooks",
+    "turkish"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cagataykayakiran/prompt-coach.git"
+  },
+  "homepage": "https://github.com/cagataykayakiran/prompt-coach#readme"
+}
